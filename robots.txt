@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://YOUR-USERNAME.github.io/toolora-qr/sitemap.xml
+
+Sitemap: https://ahmedshammas07.github.io/toolora-qr/sitemap.xml
