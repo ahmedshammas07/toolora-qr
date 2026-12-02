@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create free QR codes for websites, text, Wi-Fi, email, phone numbers, WhatsApp and contact cards. Customize colors and download your QR code as a PNG.">
+  <meta name="theme-color" content="#101827">
+  <title>Free QR Code Generator Online | Toolora QR</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/toolora-qr/">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Toolora QR home"><span class="brand-mark">▦</span><span>Toolora <b>QR</b></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a><a href="tools.html">Tools</a><a href="scanner.html">QR Scanner</a><a href="about.html">About</a><a href="faq.html">FAQ</a>
+        <a class="nav-cta" href="#generator">Create QR code</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="pulse"></span> FREE ONLINE QR TOOL</span>
+          <h1>Make a QR code.<br><span>Make it simple.</span></h1>
+          <p class="hero-lead">Create clean, customizable QR codes for links, Wi-Fi, contact details and more. No account needed. Your QR content is processed in your browser.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#generator">Create your QR code <span>→</span></a><a class="button button-quiet" href="scanner.html">Scan a QR code</a></div>
+          <div class="trust-row"><span>✓ Free to use</span><span>✓ Instant PNG download</span><span>✓ No sign-up</span></div>
+        </div>
+        <div class="hero-art" aria-label="Decorative QR code illustration">
+          <div class="art-glow"></div><div class="qr-illustration"><div class="qr-pattern"></div><span class="qr-center">T</span></div>
+          <div class="float-card float-top"><span class="float-icon">↗</span><span><b>Quick sharing</b><small>Scan and go</small></span></div>
+          <div class="float-card float-bottom"><span class="float-icon green">✓</span><span><b>Ready to download</b><small>PNG image</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section generator-section" id="generator">
+      <div class="container">
+        <div class="section-heading center"><span class="eyebrow">QR CODE MAKER</span><h2>Your QR code, your way.</h2><p>Choose what you want to share, add your details and generate a code.</p></div>
+        <div class="generator-card">
+          <div class="generator-form">
+            <div class="field"><label for="qr-type">What would you like to share?</label>
+              <select id="qr-type">
+                <option value="url">Website URL</option><option value="text">Plain text</option><option value="wifi">Wi-Fi network</option>
+                <option value="email">Email</option><option value="phone">Phone number</option><option value="whatsapp">WhatsApp message</option><option value="vcard">Contact card (vCard)</option>
+              </select>
+            </div>
+            <div id="dynamic-fields" class="dynamic-fields"></div>
+            <div class="customize">
+              <h3>Customize your QR code</h3>
+              <div class="color-fields">
+                <div class="field"><label for="dark-color">QR color</label><div class="color-control"><input id="dark-color" type="color" value="#172554"><span>#172554</span></div></div>
+                <div class="field"><label for="light-color">Background</label><div class="color-control"><input id="light-color" type="color" value="#ffffff"><span>#FFFFFF</span></div></div>
+              </div>
+            </div>
+            <button class="button button-primary button-full" id="generate-btn" type="button">Generate QR code <span>→</span></button>
+            <p class="form-note" id="form-status" role="status" aria-live="polite">Enter your information to get started.</p>
+          </div>
+          <div class="preview-panel">
+            <div class="preview-label"><span>YOUR QR CODE</span><span class="live-dot">● LIVE PREVIEW</span></div>
+            <div class="qr-output" id="qr-output"><div class="empty-qr"><span class="empty-qr-icon">▦</span><b>Your QR code appears here</b><small>Choose a type and generate your code.</small></div></div>
+            <div class="download-actions"><button class="button button-dark" id="download-btn" type="button" disabled>↓ Download PNG</button><button class="button button-outline" id="copy-btn" type="button" disabled>Copy content</button></div>
+            <p class="preview-footnote">Tip: Test your QR code with a phone camera before printing or sharing it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">MADE FOR EVERYDAY USE</span><h2>One little code. Many possibilities.</h2><p>Use QR codes to make information easier to access and share.</p></div>
+        <div class="use-grid">
+          <article class="use-card"><span class="use-icon purple">↗</span><h3>Website links</h3><p>Help people open your website, portfolio, menu or landing page.</p></article>
+          <article class="use-card"><span class="use-icon blue">⌁</span><h3>Wi-Fi access</h3><p>Let guests connect to your wireless network by scanning a code.</p></article>
+          <article class="use-card"><span class="use-icon orange">✉</span><h3>Contact details</h3><p>Share phone, email and contact-card information conveniently.</p></article>
+          <article class="use-card"><span class="use-icon green">▤</span><h3>Quick information</h3><p>Turn a short message or useful note into a scannable code.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-section">
+        <div><span class="eyebrow">SIMPLE BY DESIGN</span><h2>Useful QR codes without the fuss.</h2><p class="body-copy">Toolora QR is designed to make everyday QR creation straightforward. Select a format, enter the information and download your code.</p><a class="text-link" href="tools.html">Explore all QR tools <span>→</span></a></div>
+        <div class="feature-list"><div><span>01</span><p><b>Easy to use</b><small>A clear workflow with helpful field labels.</small></p></div><div><span>02</span><p><b>Customizable</b><small>Choose foreground and background colors.</small></p></div><div><span>03</span><p><b>Browser-based</b><small>Your QR content is generated on your device.</small></p></div></div>
+      </div>
+    </section>
+
+    <section class="cta-band"><div class="container cta-inner"><div><h2>Ready to create your first QR code?</h2><p>It takes just a few moments.</p></div><a class="button button-light" href="#generator">Create a free QR code <span>→</span></a></div></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid"><div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-mark">▦</span><span>Toolora <b>QR</b></span></a><p>A simple browser-based QR code maker for links, text, Wi-Fi and contact details.</p></div>
+      <div><h3>Explore</h3><a href="index.html#generator">QR generator</a><a href="scanner.html">QR scanner</a><a href="tools.html">Tools</a><a href="scanner.html">QR scanner</a><a href="faq.html">FAQs</a></div>
+      <div><h3>Company</h3><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
+      <div><h3>Legal</h3><a href="privacy-policy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Toolora QR. All rights reserved.</span><span>Founded by Ahmed Shammas · Made to make sharing simpler.</span></div>
+  </footer>
+</body>
+</html>

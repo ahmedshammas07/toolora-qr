@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Scan QR codes online with your camera or decode a QR code from an image using Toolora QR. Free and browser-based.">
+  <meta name="theme-color" content="#101827">
+  <title>Free Online QR Code Scanner | Toolora QR</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js" defer></script>
+  <script src="assets/app.js" defer></script>
+  <script src="assets/scanner.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Toolora QR home"><span class="brand-mark">▦</span><span>Toolora <b>QR</b></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="tools.html">Tools</a><a class="active" href="scanner.html">QR Scanner</a><a href="about.html">About</a><a href="faq.html">FAQ</a>
+        <a class="nav-cta" href="index.html#generator">Create QR code</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><span class="eyebrow">FREE QR CODE READER</span><h1>Scan a QR code instantly.</h1><p>Use your device camera or upload an image. Your QR code is decoded in your browser, and the result stays on this page until you leave or clear it.</p></div></section>
+    <section class="section scanner-section">
+      <div class="container scanner-layout">
+        <div class="scanner-card">
+          <div class="scanner-tabs" role="group" aria-label="Choose scan method">
+            <button class="button button-primary" id="camera-tab" type="button" aria-pressed="true">Use camera</button>
+            <button class="button button-outline" id="upload-tab" type="button" aria-pressed="false">Upload image</button>
+          </div>
+          <div id="camera-panel">
+            <div class="camera-frame">
+              <video id="scanner-video" playsinline muted aria-label="Camera preview for QR scanning"></video>
+              <div class="camera-placeholder" id="camera-placeholder"><span>▦</span><b>Your camera preview will appear here</b><small>Allow camera access when your browser asks.</small></div>
+              <div class="scan-guide" aria-hidden="true"></div>
+            </div>
+            <div class="scanner-actions"><button class="button button-primary" id="start-camera" type="button">Start camera</button><button class="button button-outline" id="stop-camera" type="button" disabled>Stop camera</button></div>
+            <p class="scanner-note" id="camera-status" role="status" aria-live="polite">Camera scanning works on HTTPS pages and requires your permission.</p>
+          </div>
+          <div id="upload-panel" hidden>
+            <label class="upload-drop" for="qr-image"><span>↑</span><b>Choose an image containing a QR code</b><small>PNG, JPG, WEBP and other browser-supported image formats</small><input id="qr-image" type="file" accept="image/*"></label>
+            <p class="scanner-note" id="upload-status" role="status" aria-live="polite">Choose an image to scan. The image is processed in your browser.</p>
+          </div>
+        </div>
+        <aside class="scanner-result-card">
+          <span class="eyebrow">SCAN RESULT</span><h2>Decoded content</h2>
+          <div class="scan-result" id="scan-result" aria-live="polite"><span class="result-icon">▦</span><b>No QR code scanned yet</b><small>Your decoded text or link will appear here.</small></div>
+          <div class="result-actions"><button class="button button-dark" id="copy-result" type="button" disabled>Copy result</button><button class="button button-outline" id="clear-result" type="button" disabled>Clear</button></div>
+          <p class="scanner-safety">For your safety, check a decoded link before opening it. QR codes can contain links or text from unknown sources.</p>
+        </aside>
+      </div>
+    </section>
+    <section class="soft-section section"><div class="container scanner-info"><span class="eyebrow">HOW IT WORKS</span><h2>Two simple ways to scan.</h2><div class="use-grid"><article class="use-card"><span class="use-icon blue">◉</span><h3>Camera scanning</h3><p>Start your camera, point it at a QR code and hold your device steady until it is recognized.</p></article><article class="use-card"><span class="use-icon purple">↑</span><h3>Image scanning</h3><p>Upload a picture or screenshot containing a QR code to decode it without using the camera.</p></article><article class="use-card"><span class="use-icon green">✓</span><h3>Browser-based</h3><p>The scanner decodes the image on your device. It does not send the QR contents to a Toolora QR server.</p></article><article class="use-card"><span class="use-icon orange">!</span><h3>Check before opening</h3><p>Review the decoded content and make sure you trust a website before visiting it.</p></article></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div class="footer-brand"><a class="brand brand-light" href="index.html"><span class="brand-mark">▦</span><span>Toolora <b>QR</b></span></a><p>A simple browser-based QR code maker and scanner for everyday sharing.</p></div><div><h3>Explore</h3><a href="index.html#generator">QR generator</a><a href="scanner.html">QR scanner</a><a href="tools.html">Tools</a><a href="faq.html">FAQs</a></div><div><h3>Company</h3><a href="about.html">About us</a><a href="contact.html">Contact</a></div><div><h3>Legal</h3><a href="privacy-policy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Toolora QR. All rights reserved.</span><span>Founded by Ahmed Shammas · Made to make sharing simpler.</span></div></footer>
+</body>
+</html>
